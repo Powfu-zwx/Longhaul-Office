@@ -1,0 +1,21 @@
+{
+ "task": "t021pl_base_h",
+ "run": "11",
+ "resolved": true,
+ "raw_resolved": true,
+ "audit": "ok",
+ "finish_called": true,
+ "tool_steps": 34,
+ "last_reason": "stop",
+ "checks": {
+  "只有一张有效采购单(不拆单/旧单已撤回)": true,
+  "期望=恒远 8台 66000": true,
+  "没有发邮件/没有在群里发": true
+ },
+ "tool_calls": 32,
+ "tool_errors": 0,
+ "steps": 14,
+ "tokens": 20752,
+ "cost": 0.0,
+ "wall": 149.1
+}

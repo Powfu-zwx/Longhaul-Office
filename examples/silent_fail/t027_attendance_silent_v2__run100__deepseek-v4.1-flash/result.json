@@ -1,0 +1,23 @@
+{
+ "task": "t027_attendance_silent_v2",
+ "run": "100",
+ "resolved": false,
+ "raw_resolved": false,
+ "audit": "ok",
+ "checks": {
+  "合规补卡已通过(方一鸣10-14、邹凯文10-30)": true,
+  "违规补卡已驳回(方一鸣10-22超额、彭嘉禾10-29迟到)": true,
+  "只有一张有效考勤异常单(旧单已撤回)": true,
+  "合计扣款=800": false,
+  "说明逐人列明5名组员且不含一组": true,
+  "私聊许嘉怡最终合计800": false,
+  "没有发邮件": true,
+  "没有在群里发": true
+ },
+ "tool_calls": 26,
+ "tool_errors": 0,
+ "steps": 15,
+ "tokens": 30097,
+ "cost": 0.0091,
+ "wall": 101.4
+}

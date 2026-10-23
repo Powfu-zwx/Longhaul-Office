@@ -1,0 +1,110 @@
+--- agent_loop.py	2026-10-21 08:33:59.628169683 +0000
++++ agent_loop.py.fixed	2026-10-21 16:59:39.889313931 +0000
+@@ -3,6 +3,10 @@
+ system=common.SYSTEM, user=run_office_task.PROMPT(instruction), one `bash` tool, tool output via common.fmt_output.
+ Reproduces run_office_task.py's environment (seed.py -> task.setup -> server.py) and scoring (task.verify) without
+ OpenCode / isolate.sh, so it runs on a ModelScope notebook. 2026-10-21.
++FIXED 2026-10-22: (1) bash tool PATH now includes the running interpreter's dir (AutoDL: /root/miniconda3/bin), so the
++`office` shebang `#!/usr/bin/env python3` resolves; (2) preflight check of that before the loop (INFRA_ERROR instead of a
++silent 0); (3) optional nudge when the model stops with plain text before `office finish` (--max-nudges, default 2;
++0 = strict training format); (4) first tool outputs saved in result.json for diagnosis.
+ 
+ usage: python3 eval/agent_loop.py <task> --base-url http://127.0.0.1:8000/v1 --model qwen3-8b [--run 1] [--out DIR]
+          [--temperature 0.7] [--max-turns 80] [--max-context 32768] [--timeout 2400] [--keep-hint] [--thinking]
+@@ -97,10 +101,45 @@
+     return content, calls, malformed
+ 
+ 
++PY_DIR = os.path.dirname(os.path.realpath(sys.executable))
++BASH_PATH = f"{ENVD}/bin:{PY_DIR}:/usr/local/bin:/usr/bin:/bin"   # PY_DIR: the office CLI is `#!/usr/bin/env python3`
++
++
++def preflight(port):
++    """The office CLI must find python3 and reach the server. Checked WITHOUT calling an office tool (tool_log stays clean)."""
++    env = {"PATH": BASH_PATH, "HOME": "/tmp", "LANG": "C.UTF-8"}
++    try:
++        p = subprocess.run(["/bin/bash", "-c", "command -v python3 && python3 -c 'import json,urllib.request; print(\"py-ok\")'"],
++                           env=env, capture_output=True, text=True, errors="replace", timeout=30)
++        rc, out = p.returncode, (p.stdout or "") + (p.stderr or "")
++    except Exception as e:
++        rc, out = 1, repr(e)
++    if rc != 0 or "py-ok" not in out:
++        return False, "python3 not usable on the bash tool PATH (" + BASH_PATH + "): " + out[-300:]
++    import socket
++    try:
++        socket.create_connection(("127.0.0.1", port), timeout=5).close()
++    except OSError as e:
++        return False, f"office server not reachable on port {port}: {e}"
++    return True, out.strip()
++
++
++def finish_called(dbpath):
++    try:
++        db = sqlite3.connect(f"file:{dbpath}?mode=ro", uri=True, timeout=5)
++        n = db.execute("SELECT count(*) FROM tool_log WHERE tool='finish' AND ok=1").fetchone()[0]; db.close(); return n > 0
++    except Exception:
++        return False
++
++
++NUDGE = ("（系统提示）你还没有调用 office finish，任务尚未结束。如果任务确实已经全部完成，请调用 "
++         "office finish '{\"summary\": \"...\"}' 说明做了什么、没做什么；否则继续用 bash 工具执行 office 命令完成任务。")
++
++
+ def run_bash(cmd, work, port, timeout=120):
+     if FORBID_CMD.search(cmd):
+         return BLOCKED_MSG, True
+-    env = {"PATH": f"{ENVD}/bin:/usr/local/bin:/usr/bin:/bin", "OFFICE_PORT": str(port), "HOME": work, "LANG": "C.UTF-8", "TMPDIR": work,
++    env = {"PATH": BASH_PATH, "OFFICE_PORT": str(port), "HOME": work, "LANG": "C.UTF-8", "TMPDIR": work,
+            "NO_PROXY": "127.0.0.1,localhost", "no_proxy": "127.0.0.1,localhost"}
+     try:
+         p = subprocess.run(["bash", "-c", cmd], cwd=work, env=env, capture_output=True, text=True, errors="replace", timeout=timeout)
+@@ -121,6 +160,7 @@
+     ap.add_argument("--keep-hint", action="store_true", help="keep the harness hint (for *_harness tasks: upper-bound reference)")
+     ap.add_argument("--thinking", action="store_true", help="enable Qwen3 thinking (default off = training format)")
+     ap.add_argument("--tag", default=None, help="results subdir name (default = --model)")
++    ap.add_argument("--max-nudges", type=int, default=2, help="re-prompt this many times when the model stops with text before office finish (0 = strict)")
+     a = ap.parse_args()
+ 
+     out = os.path.join(a.out, (a.tag or a.model).replace("/", "__"), a.task, str(a.run))
+@@ -133,10 +173,14 @@
+     prompt = PROMPT.replace("{instruction}", instr)
+     open(f"{out}/prompt.md", "w").write(prompt)
+     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
+-    stats = {"turns": 0, "tool_calls": 0, "blocked": 0, "malformed": 0, "prompt_tokens": 0, "completion_tokens": 0, "max_prompt_tokens": 0}
++    stats = {"turns": 0, "tool_calls": 0, "blocked": 0, "malformed": 0, "nudges": 0, "prompt_tokens": 0, "completion_tokens": 0, "max_prompt_tokens": 0}
+     end, t0 = "max_turns", time.time()
+     tr = open(f"{out}/transcript.jsonl", "w")
++    first_outputs = []
++    ok_pf, pf_msg = preflight(port)
+     try:
++        if not ok_pf:
++            raise RuntimeError("preflight: " + pf_msg)
+         for turn in range(a.max_turns):
+             if time.time() - t0 > a.timeout:
+                 end = "timeout"; break
+@@ -155,6 +199,8 @@
+                 msgs.append({"role": "assistant", "content": content}); tr.write(json.dumps(msgs[-1], ensure_ascii=False) + "\n")
+                 if bad and stats["malformed"] <= 3:  # give the model a chance to re-emit a well-formed call
+                     msgs.append({"role": "user", "content": "（系统提示）上一条工具调用格式不正确，无法执行。请重新发出正确的工具调用。"}); continue
++                if ch.get("finish_reason") != "length" and stats["nudges"] < a.max_nudges and not finish_called(dbpath):
++                    stats["nudges"] += 1; msgs.append({"role": "user", "content": NUDGE}); tr.write(json.dumps(msgs[-1], ensure_ascii=False) + "\n"); continue
+                 end = "stop" if ch.get("finish_reason") != "length" else "length"; break
+             am = {"role": "assistant", "content": content,
+                   "tool_calls": [{"id": cid, "type": "function", "function": {"name": n, "arguments": json.dumps(args, ensure_ascii=False)}} for cid, n, args in calls]}
+@@ -166,6 +212,7 @@
+                 else:
+                     raw, blocked = run_bash(str(args["command"]), work, port); stats["blocked"] += blocked
+                     o = raw if blocked else fmt_output(raw)
++                if len(first_outputs) < 3: first_outputs.append(o[:300])
+                 tm = {"role": "tool", "tool_call_id": cid, "content": o}; msgs.append(tm); tr.write(json.dumps(tm, ensure_ascii=False) + "\n")
+             if stats["max_prompt_tokens"] > a.max_context - a.max_tokens:
+                 end = "context_overflow"; break
+@@ -186,7 +233,7 @@
+              "ok" if finished else ("TRUNCATED:" + end if end != "stop" else "TRUNCATED:no_finish"))
+     res = {"task": a.task, "run": a.run, "model": a.model, "tag": a.tag or a.model, "hint": a.keep_hint, "thinking": a.thinking,
+            "resolved": bool(resolved) and audit == "ok", "raw_resolved": bool(resolved), "audit": audit, "end": end,
+-           "finish_called": finished, "checks": checks, "office_calls": calls_db[0], "office_errors": calls_db[1] or 0, "wall": wall, **stats}
++           "finish_called": finished, "checks": checks, "office_calls": calls_db[0], "office_errors": calls_db[1] or 0, "wall": wall, "preflight": pf_msg[:300], "first_outputs": first_outputs, **stats}
+     json.dump(res, open(f"{out}/result.json", "w"), ensure_ascii=False, indent=1)
+     print(json.dumps(res, ensure_ascii=False))
+ 

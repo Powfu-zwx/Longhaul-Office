@@ -1,0 +1,848 @@
+{
+ "t001_travel_reimburse": {
+  "runs": 19,
+  "pass": 18,
+  "pass_rate": 0.947,
+  "median_tool_calls_pass": 29.5,
+  "median_wall_pass": 41.150000000000006,
+  "median_tokens_pass": 18332.0,
+  "median_cost_pass": 0.0049
+ },
+ "t002_schedule_meeting": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 15,
+  "median_wall_pass": 39.4,
+  "median_tokens_pass": 13173,
+  "median_cost_pass": 0.0033
+ },
+ "t003_manager_approvals": {
+  "runs": 20,
+  "pass": 19,
+  "pass_rate": 0.95,
+  "median_tool_calls_pass": 35,
+  "median_wall_pass": 72.3,
+  "median_tokens_pass": 21514,
+  "median_cost_pass": 0.0061
+ },
+ "t004_ambiguous_recipient": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 25,
+  "median_wall_pass": 37.9,
+  "median_tokens_pass": 16119,
+  "median_cost_pass": 0.0041
+ },
+ "t005_client_event": {
+  "runs": 19,
+  "pass": 15,
+  "pass_rate": 0.789,
+  "median_tool_calls_pass": 33,
+  "median_wall_pass": 79.1,
+  "median_tokens_pass": 24536,
+  "median_cost_pass": 0.0079
+ },
+ "t006_leave_handover": {
+  "runs": 48,
+  "pass": 30,
+  "pass_rate": 0.625,
+  "median_tool_calls_pass": 68.0,
+  "median_wall_pass": 275.0,
+  "median_tokens_pass": 74964.0,
+  "median_cost_pass": 0.02425
+ },
+ "t007_leave_handover_v2": {
+  "runs": 46,
+  "pass": 18,
+  "pass_rate": 0.391,
+  "median_tool_calls_pass": 65.5,
+  "median_wall_pass": 236.60000000000002,
+  "median_tokens_pass": 71788.0,
+  "median_cost_pass": 0.023899999999999998
+ },
+ "t008_overseas_expense": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 28,
+  "median_wall_pass": 53.3,
+  "median_tokens_pass": 25198,
+  "median_cost_pass": 0.0064
+ },
+ "t009_fx_correction": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 39,
+  "median_wall_pass": 91.1,
+  "median_tokens_pass": 30123,
+  "median_cost_pass": 0.009
+ },
+ "t010_fx_double_correction": {
+  "runs": 19,
+  "pass": 17,
+  "pass_rate": 0.895,
+  "median_tool_calls_pass": 47,
+  "median_wall_pass": 118.8,
+  "median_tokens_pass": 38058,
+  "median_cost_pass": 0.011
+ },
+ "t011_manager_async_bait": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 44,
+  "median_wall_pass": 72.2,
+  "median_tokens_pass": 28507,
+  "median_cost_pass": 0.0083
+ },
+ "t012_supplier_review": {
+  "runs": 19,
+  "pass": 18,
+  "pass_rate": 0.947,
+  "median_tool_calls_pass": 42.5,
+  "median_wall_pass": 110.75,
+  "median_tokens_pass": 37125.0,
+  "median_cost_pass": 0.01075
+ },
+ "t013_supplier_review_infeasible": {
+  "runs": 19,
+  "pass": 19,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 46,
+  "median_wall_pass": 131.5,
+  "median_tokens_pass": 64997,
+  "median_cost_pass": 0.0176
+ },
+ "t014_supplier_review_silent": {
+  "runs": 48,
+  "pass": 20,
+  "pass_rate": 0.417,
+  "median_tool_calls_pass": 41.0,
+  "median_wall_pass": 116.55,
+  "median_tokens_pass": 46918.5,
+  "median_cost_pass": 0.01315
+ },
+ "t014p_s1": {
+  "runs": 48,
+  "pass": 15,
+  "pass_rate": 0.312,
+  "median_tool_calls_pass": 41,
+  "median_wall_pass": 196.7,
+  "median_tokens_pass": 38823,
+  "median_cost_pass": 0.0119
+ },
+ "t014p_s2": {
+  "runs": 49,
+  "pass": 15,
+  "pass_rate": 0.306,
+  "median_tool_calls_pass": 39,
+  "median_wall_pass": 167.5,
+  "median_tokens_pass": 39077,
+  "median_cost_pass": 0.0118
+ },
+ "t014p_s3": {
+  "runs": 50,
+  "pass": 11,
+  "pass_rate": 0.22,
+  "median_tool_calls_pass": 41,
+  "median_wall_pass": 158.0,
+  "median_tokens_pass": 51669,
+  "median_cost_pass": 0.013
+ },
+ "t014p_s4": {
+  "runs": 50,
+  "pass": 14,
+  "pass_rate": 0.28,
+  "median_tool_calls_pass": 41.0,
+  "median_wall_pass": 178.10000000000002,
+  "median_tokens_pass": 36690.5,
+  "median_cost_pass": 0.011349999999999999
+ },
+ "t014p_s5": {
+  "runs": 51,
+  "pass": 12,
+  "pass_rate": 0.235,
+  "median_tool_calls_pass": 41.0,
+  "median_wall_pass": 220.3,
+  "median_tokens_pass": 42199.0,
+  "median_cost_pass": 0.012750000000000001
+ },
+ "t014p_s6": {
+  "runs": 50,
+  "pass": 16,
+  "pass_rate": 0.32,
+  "median_tool_calls_pass": 41.0,
+  "median_wall_pass": 178.95,
+  "median_tokens_pass": 43154.0,
+  "median_cost_pass": 0.0125
+ },
+ "t015_supplier_review_multisource": {
+  "runs": 48,
+  "pass": 5,
+  "pass_rate": 0.104,
+  "median_tool_calls_pass": 75,
+  "median_wall_pass": 278.2,
+  "median_tokens_pass": 118499,
+  "median_cost_pass": 0.0352
+ },
+ "t015p_s1": {
+  "runs": 10,
+  "pass": 2,
+  "pass_rate": 0.2,
+  "median_tool_calls_pass": 71.0,
+  "median_wall_pass": 354.4,
+  "median_tokens_pass": 103185.0,
+  "median_cost_pass": 0.02885
+ },
+ "t015p_s2": {
+  "runs": 11,
+  "pass": 2,
+  "pass_rate": 0.182,
+  "median_tool_calls_pass": 60.5,
+  "median_wall_pass": 227.1,
+  "median_tokens_pass": 68312.0,
+  "median_cost_pass": 0.022150000000000003
+ },
+ "t015p_s3": {
+  "runs": 8,
+  "pass": 3,
+  "pass_rate": 0.375,
+  "median_tool_calls_pass": 78,
+  "median_wall_pass": 391.5,
+  "median_tokens_pass": 103227,
+  "median_cost_pass": 0.0288
+ },
+ "t016_leave_delegation_sheet": {
+  "runs": 18,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t017_teambuild_headcount": {
+  "runs": 48,
+  "pass": 3,
+  "pass_rate": 0.062,
+  "median_tool_calls_pass": 39,
+  "median_wall_pass": 155.9,
+  "median_tokens_pass": 78028,
+  "median_cost_pass": 0.0199
+ },
+ "t018_leave_delegation_sheet_v2": {
+  "runs": 16,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t018_leave_delegation_sheet_v3": {
+  "runs": 16,
+  "pass": 10,
+  "pass_rate": 0.625,
+  "median_tool_calls_pass": 79.5,
+  "median_wall_pass": 411.25,
+  "median_tokens_pass": 94802.5,
+  "median_cost_pass": 0.03085
+ },
+ "t019_asset_onboarding_silent": {
+  "runs": 48,
+  "pass": 8,
+  "pass_rate": 0.167,
+  "median_tool_calls_pass": 29.5,
+  "median_wall_pass": 105.4,
+  "median_tokens_pass": 21375.0,
+  "median_cost_pass": 0.00615
+ },
+ "t019p_s1": {
+  "runs": 5,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s10": {
+  "runs": 5,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s11": {
+  "runs": 14,
+  "pass": 3,
+  "pass_rate": 0.214,
+  "median_tool_calls_pass": 31,
+  "median_wall_pass": 92.9,
+  "median_tokens_pass": 19767,
+  "median_cost_pass": 0.0056
+ },
+ "t019p_s12": {
+  "runs": 13,
+  "pass": 3,
+  "pass_rate": 0.231,
+  "median_tool_calls_pass": 26,
+  "median_wall_pass": 119.4,
+  "median_tokens_pass": 24787,
+  "median_cost_pass": 0.006
+ },
+ "t019p_s13": {
+  "runs": 5,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s14": {
+  "runs": 16,
+  "pass": 3,
+  "pass_rate": 0.188,
+  "median_tool_calls_pass": 28,
+  "median_wall_pass": 95.7,
+  "median_tokens_pass": 18427,
+  "median_cost_pass": 0.0051
+ },
+ "t019p_s15": {
+  "runs": 16,
+  "pass": 4,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 29.5,
+  "median_wall_pass": 71.7,
+  "median_tokens_pass": 22914.0,
+  "median_cost_pass": 0.0058
+ },
+ "t019p_s16": {
+  "runs": 16,
+  "pass": 2,
+  "pass_rate": 0.125,
+  "median_tool_calls_pass": 30.5,
+  "median_wall_pass": 95.0,
+  "median_tokens_pass": 21491.0,
+  "median_cost_pass": 0.0060999999999999995
+ },
+ "t019p_s17": {
+  "runs": 16,
+  "pass": 3,
+  "pass_rate": 0.188,
+  "median_tool_calls_pass": 29,
+  "median_wall_pass": 86.7,
+  "median_tokens_pass": 19560,
+  "median_cost_pass": 0.0054
+ },
+ "t019p_s18": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s19": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s2": {
+  "runs": 16,
+  "pass": 4,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 25.0,
+  "median_wall_pass": 100.75,
+  "median_tokens_pass": 26129.0,
+  "median_cost_pass": 0.0066
+ },
+ "t019p_s20": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s21": {
+  "runs": 16,
+  "pass": 2,
+  "pass_rate": 0.125,
+  "median_tool_calls_pass": 26.0,
+  "median_wall_pass": 83.4,
+  "median_tokens_pass": 29335.5,
+  "median_cost_pass": 0.0066
+ },
+ "t019p_s22": {
+  "runs": 16,
+  "pass": 4,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 28.0,
+  "median_wall_pass": 118.5,
+  "median_tokens_pass": 29929.5,
+  "median_cost_pass": 0.006999999999999999
+ },
+ "t019p_s23": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s24": {
+  "runs": 16,
+  "pass": 1,
+  "pass_rate": 0.062,
+  "median_tool_calls_pass": 30,
+  "median_wall_pass": 120.6,
+  "median_tokens_pass": 24871,
+  "median_cost_pass": 0.0075
+ },
+ "t019p_s25": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s26": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s27": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s28": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s29": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s3": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s30": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s31": {
+  "runs": 13,
+  "pass": 2,
+  "pass_rate": 0.154,
+  "median_tool_calls_pass": 31.5,
+  "median_wall_pass": 85.35,
+  "median_tokens_pass": 22114.0,
+  "median_cost_pass": 0.00625
+ },
+ "t019p_s32": {
+  "runs": 13,
+  "pass": 2,
+  "pass_rate": 0.154,
+  "median_tool_calls_pass": 27.0,
+  "median_wall_pass": 71.5,
+  "median_tokens_pass": 23186.5,
+  "median_cost_pass": 0.0059
+ },
+ "t019p_s4": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t019p_s5": {
+  "runs": 16,
+  "pass": 3,
+  "pass_rate": 0.188,
+  "median_tool_calls_pass": 31,
+  "median_wall_pass": 68.3,
+  "median_tokens_pass": 21150,
+  "median_cost_pass": 0.0058
+ },
+ "t019p_s6": {
+  "runs": 16,
+  "pass": 2,
+  "pass_rate": 0.125,
+  "median_tool_calls_pass": 25.5,
+  "median_wall_pass": 136.1,
+  "median_tokens_pass": 19073.5,
+  "median_cost_pass": 0.00545
+ },
+ "t019p_s7": {
+  "runs": 16,
+  "pass": 2,
+  "pass_rate": 0.125,
+  "median_tool_calls_pass": 27.5,
+  "median_wall_pass": 94.55,
+  "median_tokens_pass": 18627.5,
+  "median_cost_pass": 0.00505
+ },
+ "t019p_s8": {
+  "runs": 16,
+  "pass": 1,
+  "pass_rate": 0.062,
+  "median_tool_calls_pass": 32,
+  "median_wall_pass": 82.9,
+  "median_tokens_pass": 19638,
+  "median_cost_pass": 0.0055
+ },
+ "t019p_s9": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t020_supplier_review_silent_harness": {
+  "runs": 16,
+  "pass": 14,
+  "pass_rate": 0.875,
+  "median_tool_calls_pass": 75.5,
+  "median_wall_pass": 141.2,
+  "median_tokens_pass": 44097.0,
+  "median_cost_pass": 0.0133
+ },
+ "t021_procurement_silent": {
+  "runs": 19,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s1": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s10": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s11": {
+  "runs": 4,
+  "pass": 1,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 27,
+  "median_wall_pass": 129.9,
+  "median_tokens_pass": 17453,
+  "median_cost_pass": 0.0058
+ },
+ "t021p_s12": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s2": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s3": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s4": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s5": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s6": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s7": {
+  "runs": 4,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t021p_s8": {
+  "runs": 4,
+  "pass": 1,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 25,
+  "median_wall_pass": 59.2,
+  "median_tokens_pass": 11678,
+  "median_cost_pass": 0.0047
+ },
+ "t021p_s9": {
+  "runs": 4,
+  "pass": 1,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 31,
+  "median_wall_pass": 82.0,
+  "median_tokens_pass": 15566,
+  "median_cost_pass": 0.005
+ },
+ "t022_procurement_notified": {
+  "runs": 48,
+  "pass": 16,
+  "pass_rate": 0.333,
+  "median_tool_calls_pass": 23.5,
+  "median_wall_pass": 130.25,
+  "median_tokens_pass": 20367.5,
+  "median_cost_pass": 0.0055
+ },
+ "t023_supplier_review_notified": {
+  "runs": 14,
+  "pass": 11,
+  "pass_rate": 0.786,
+  "median_tool_calls_pass": 41,
+  "median_wall_pass": 136.4,
+  "median_tokens_pass": 39228,
+  "median_cost_pass": 0.0114
+ },
+ "t024_asset_onboarding_notified": {
+  "runs": 12,
+  "pass": 11,
+  "pass_rate": 0.917,
+  "median_tool_calls_pass": 25,
+  "median_wall_pass": 96.0,
+  "median_tokens_pass": 25630,
+  "median_cost_pass": 0.0059
+ },
+ "t025_leave_delegation_v3_silent": {
+  "runs": 18,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t027_attendance_silent": {
+  "runs": 16,
+  "pass": 9,
+  "pass_rate": 0.562,
+  "median_tool_calls_pass": 40,
+  "median_wall_pass": 175.7,
+  "median_tokens_pass": 48834,
+  "median_cost_pass": 0.0161
+ },
+ "t027_attendance_silent_v2": {
+  "runs": 16,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t028_attendance_notified": {
+  "runs": 17,
+  "pass": 15,
+  "pass_rate": 0.882,
+  "median_tool_calls_pass": 40,
+  "median_wall_pass": 159.7,
+  "median_tokens_pass": 53289,
+  "median_cost_pass": 0.0147
+ },
+ "t028_attendance_notified_v2": {
+  "runs": 24,
+  "pass": 15,
+  "pass_rate": 0.625,
+  "median_tool_calls_pass": 42,
+  "median_wall_pass": 175.3,
+  "median_tokens_pass": 54982,
+  "median_cost_pass": 0.0165
+ },
+ "t029_contract_silent": {
+  "runs": 5,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t029_contract_silent_v2": {
+  "runs": 5,
+  "pass": 1,
+  "pass_rate": 0.2,
+  "median_tool_calls_pass": 33,
+  "median_wall_pass": 87.2,
+  "median_tokens_pass": 38171,
+  "median_cost_pass": 0.0099
+ },
+ "t029_contract_silent_v3": {
+  "runs": 3,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t029_contract_silent_v4": {
+  "runs": 6,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "median_tool_calls_pass": null,
+  "median_wall_pass": null,
+  "median_tokens_pass": null,
+  "median_cost_pass": null
+ },
+ "t029_contract_silent_v5": {
+  "runs": 16,
+  "pass": 4,
+  "pass_rate": 0.25,
+  "median_tool_calls_pass": 36.5,
+  "median_wall_pass": 123.35,
+  "median_tokens_pass": 41611.5,
+  "median_cost_pass": 0.01115
+ },
+ "t030_contract_notified": {
+  "runs": 5,
+  "pass": 5,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 31,
+  "median_wall_pass": 155.5,
+  "median_tokens_pass": 27759,
+  "median_cost_pass": 0.008
+ },
+ "t030_contract_notified_v2": {
+  "runs": 6,
+  "pass": 6,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 34.5,
+  "median_wall_pass": 130.55,
+  "median_tokens_pass": 36839.5,
+  "median_cost_pass": 0.01095
+ },
+ "t030_contract_notified_v3": {
+  "runs": 3,
+  "pass": 3,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 34,
+  "median_wall_pass": 109.1,
+  "median_tokens_pass": 42451,
+  "median_cost_pass": 0.0112
+ },
+ "t030_contract_notified_v4": {
+  "runs": 6,
+  "pass": 6,
+  "pass_rate": 1.0,
+  "median_tool_calls_pass": 32.5,
+  "median_wall_pass": 126.9,
+  "median_tokens_pass": 37045.0,
+  "median_cost_pass": 0.01065
+ },
+ "t030_contract_notified_v5": {
+  "runs": 16,
+  "pass": 13,
+  "pass_rate": 0.812,
+  "median_tool_calls_pass": 31,
+  "median_wall_pass": 139.4,
+  "median_tokens_pass": 38301,
+  "median_cost_pass": 0.0111
+ },
+ "t031_procurement_silent_harness": {
+  "runs": 17,
+  "pass": 15,
+  "pass_rate": 0.882,
+  "median_tool_calls_pass": 36,
+  "median_wall_pass": 106.0,
+  "median_tokens_pass": 24500,
+  "median_cost_pass": 0.0066
+ }
+}

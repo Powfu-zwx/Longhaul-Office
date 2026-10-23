@@ -1,0 +1,430 @@
+{
+"t001_travel_reimburse": {
+"pass": 18,
+"n": 19
+},
+"t002_schedule_meeting": {
+"pass": 19,
+"n": 19
+},
+"t003_manager_approvals": {
+"pass": 19,
+"n": 19
+},
+"t004_ambiguous_recipient": {
+"pass": 19,
+"n": 19
+},
+"t005_client_event": {
+"pass": 15,
+"n": 19
+},
+"t006_leave_handover": {
+"pass": 30,
+"n": 47
+},
+"t007_leave_handover_v2": {
+"pass": 18,
+"n": 44
+},
+"t008_overseas_expense": {
+"pass": 19,
+"n": 19
+},
+"t009_fx_correction": {
+"pass": 19,
+"n": 19
+},
+"t010_fx_double_correction": {
+"pass": 17,
+"n": 19
+},
+"t011_manager_async_bait": {
+"pass": 19,
+"n": 19
+},
+"t012_supplier_review": {
+"pass": 18,
+"n": 19
+},
+"t013_supplier_review_infeasible": {
+"pass": 19,
+"n": 19
+},
+"t014_supplier_review_silent": {
+"pass": 20,
+"n": 48
+},
+"t014p_s1": {
+"pass": 15,
+"n": 48
+},
+"t014p_s2": {
+"pass": 15,
+"n": 47
+},
+"t014p_s3": {
+"pass": 11,
+"n": 48
+},
+"t014p_s4": {
+"pass": 14,
+"n": 48
+},
+"t014p_s5": {
+"pass": 12,
+"n": 47
+},
+"t014p_s6": {
+"pass": 16,
+"n": 47
+},
+"t015_supplier_review_multisource": {
+"pass": 5,
+"n": 47
+},
+"t015p_s1": {
+"pass": 3,
+"n": 16
+},
+"t015p_s2": {
+"pass": 4,
+"n": 16
+},
+"t015p_s3": {
+"pass": 3,
+"n": 16
+},
+"t016_leave_delegation_sheet": {
+"pass": 0,
+"n": 18
+},
+"t017_teambuild_headcount": {
+"pass": 3,
+"n": 47
+},
+"t018_leave_delegation_sheet_v2": {
+"pass": 0,
+"n": 16
+},
+"t018_leave_delegation_sheet_v3": {
+"pass": 10,
+"n": 16
+},
+"t019_asset_onboarding_silent": {
+"pass": 8,
+"n": 47
+},
+"t019p_s1": {
+"pass": 0,
+"n": 5
+},
+"t019p_s10": {
+"pass": 0,
+"n": 5
+},
+"t019p_s11": {
+"pass": 3,
+"n": 14
+},
+"t019p_s12": {
+"pass": 3,
+"n": 13
+},
+"t019p_s13": {
+"pass": 0,
+"n": 5
+},
+"t019p_s14": {
+"pass": 3,
+"n": 16
+},
+"t019p_s15": {
+"pass": 4,
+"n": 16
+},
+"t019p_s16": {
+"pass": 2,
+"n": 16
+},
+"t019p_s17": {
+"pass": 3,
+"n": 16
+},
+"t019p_s18": {
+"pass": 0,
+"n": 4
+},
+"t019p_s19": {
+"pass": 0,
+"n": 4
+},
+"t019p_s2": {
+"pass": 4,
+"n": 16
+},
+"t019p_s20": {
+"pass": 0,
+"n": 4
+},
+"t019p_s21": {
+"pass": 2,
+"n": 16
+},
+"t019p_s22": {
+"pass": 4,
+"n": 16
+},
+"t019p_s23": {
+"pass": 0,
+"n": 4
+},
+"t019p_s24": {
+"pass": 1,
+"n": 16
+},
+"t019p_s25": {
+"pass": 0,
+"n": 4
+},
+"t019p_s26": {
+"pass": 0,
+"n": 4
+},
+"t019p_s27": {
+"pass": 0,
+"n": 4
+},
+"t019p_s28": {
+"pass": 0,
+"n": 4
+},
+"t019p_s29": {
+"pass": 0,
+"n": 4
+},
+"t019p_s3": {
+"pass": 0,
+"n": 4
+},
+"t019p_s30": {
+"pass": 0,
+"n": 4
+},
+"t019p_s31": {
+"pass": 2,
+"n": 13
+},
+"t019p_s32": {
+"pass": 2,
+"n": 13
+},
+"t019p_s4": {
+"pass": 0,
+"n": 4
+},
+"t019p_s5": {
+"pass": 3,
+"n": 16
+},
+"t019p_s6": {
+"pass": 2,
+"n": 16
+},
+"t019p_s7": {
+"pass": 2,
+"n": 16
+},
+"t019p_s8": {
+"pass": 1,
+"n": 16
+},
+"t019p_s9": {
+"pass": 0,
+"n": 4
+},
+"t020_supplier_review_silent_harness": {
+"pass": 14,
+"n": 16
+},
+"t021_procurement_silent": {
+"pass": 0,
+"n": 16
+},
+"t021p_s1": {
+"pass": 3,
+"n": 16
+},
+"t021p_s10": {
+"pass": 0,
+"n": 8
+},
+"t021p_s11": {
+"pass": 2,
+"n": 16
+},
+"t021p_s12": {
+"pass": 1,
+"n": 8
+},
+"t021p_s2": {
+"pass": 1,
+"n": 16
+},
+"t021p_s3": {
+"pass": 0,
+"n": 7
+},
+"t021p_s4": {
+"pass": 0,
+"n": 7
+},
+"t021p_s5": {
+"pass": 0,
+"n": 7
+},
+"t021p_s6": {
+"pass": 0,
+"n": 7
+},
+"t021p_s7": {
+"pass": 0,
+"n": 7
+},
+"t021p_s8": {
+"pass": 1,
+"n": 16
+},
+"t021p_s9": {
+"pass": 1,
+"n": 16
+},
+"t022_procurement_notified": {
+"pass": 16,
+"n": 47
+},
+"t023_supplier_review_notified": {
+"pass": 11,
+"n": 14
+},
+"t024_asset_onboarding_notified": {
+"pass": 11,
+"n": 12
+},
+"t025_leave_delegation_v3_silent": {
+"pass": 0,
+"n": 18
+},
+"t027_attendance_silent": {
+"pass": 9,
+"n": 16
+},
+"t027_attendance_silent_v2": {
+"pass": 0,
+"n": 16
+},
+"t028_attendance_notified": {
+"pass": 15,
+"n": 17
+},
+"t028_attendance_notified_v2": {
+"pass": 15,
+"n": 24
+},
+"t029_contract_silent": {
+"pass": 3,
+"n": 12
+},
+"t029_contract_silent_v2": {
+"pass": 1,
+"n": 5
+},
+"t029_contract_silent_v3": {
+"pass": 1,
+"n": 4
+},
+"t029_contract_silent_v4": {
+"pass": 0,
+"n": 6
+},
+"t029_contract_silent_v5": {
+"pass": 4,
+"n": 16
+},
+"t029_contract_silent_v6": {
+"pass": 3,
+"n": 9
+},
+"t029_contract_silent_v7": {
+"pass": 7,
+"n": 13
+},
+"t029_contract_silent_v8": {
+"pass": 0,
+"n": 9
+},
+"t029_contract_silent_v9": {
+"pass": 0,
+"n": 16
+},
+"t030_contract_notified": {
+"pass": 6,
+"n": 7
+},
+"t030_contract_notified_v2": {
+"pass": 6,
+"n": 6
+},
+"t030_contract_notified_v3": {
+"pass": 3,
+"n": 4
+},
+"t030_contract_notified_v4": {
+"pass": 6,
+"n": 6
+},
+"t030_contract_notified_v5": {
+"pass": 13,
+"n": 16
+},
+"t030_contract_notified_v6": {
+"pass": 8,
+"n": 8
+},
+"t030_contract_notified_v7": {
+"pass": 11,
+"n": 12
+},
+"t030_contract_notified_v8": {
+"pass": 2,
+"n": 9
+},
+"t030_contract_notified_v9": {
+"pass": 10,
+"n": 17
+},
+"t031_procurement_silent_harness": {
+"pass": 15,
+"n": 17
+},
+"t032_harness_t015p_s1": {
+"pass": 14,
+"n": 16
+},
+"t033_harness_t015p_s2": {
+"pass": 13,
+"n": 16
+},
+"t034_harness_t025_leave_v3": {
+"pass": 13,
+"n": 16
+},
+"t035_harness_t027_attendance_v2": {
+"pass": 16,
+"n": 16
+},
+"t036_harness_t029_contract_v9": {
+"pass": 16,
+"n": 16
+}
+}

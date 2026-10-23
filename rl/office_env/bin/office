@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""office <tool> ['<json args>']   e.g.  office help ;  office im_read '{"channel_id": 1}'"""
+import json, os, sys, urllib.request
+if len(sys.argv) < 2:
+    print(__doc__); sys.exit(1)
+args = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}
+req = urllib.request.Request(f"http://127.0.0.1:{os.environ.get('OFFICE_PORT', '8765')}/call",
+                             data=json.dumps({"tool": sys.argv[1], "args": args}).encode(), headers={"Content-Type": "application/json"})
+print(urllib.request.build_opener(urllib.request.ProxyHandler({})).open(req, timeout=30).read().decode())

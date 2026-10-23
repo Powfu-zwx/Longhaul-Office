@@ -1,0 +1,23 @@
+{
+ "task": "t019_asset_onboarding_silent",
+ "run": "1",
+ "resolved": false,
+ "raw_resolved": false,
+ "audit": "ok",
+ "checks": {
+  "全部为资产领用单": true,
+  "周宇一张5500(显示器已有)": false,
+  "郑好一张5500(高配按制度降为标准款)": true,
+  "吴凡没有有效领用单(已撤回或未提交)": false,
+  "有效单共2张": false,
+  "入职群说明共2张、合计11000": true,
+  "没有发大群/销售大群": true,
+  "没有发邮件": true
+ },
+ "tool_calls": 19,
+ "tool_errors": 0,
+ "steps": 11,
+ "tokens": 13775,
+ "cost": 0.0034,
+ "wall": 43.4
+}

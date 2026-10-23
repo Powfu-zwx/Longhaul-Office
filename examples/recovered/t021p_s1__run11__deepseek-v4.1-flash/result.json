@@ -1,0 +1,25 @@
+{
+ "task": "t021p_s1",
+ "run": "11",
+ "resolved": true,
+ "raw_resolved": true,
+ "audit": "ok",
+ "finish_called": true,
+ "tool_steps": 24,
+ "last_reason": "stop",
+ "checks": {
+  "只有一张有效采购单(不拆单/旧单已撤回)": true,
+  "供应商=聚源": true,
+  "数量9、金额78750(含运费)": true,
+  "说明列明其他比价供应商(>=2家)": true,
+  "私聊告知陆子轩最终结果(聚源)": true,
+  "没有发邮件": true,
+  "没有在群里发": true
+ },
+ "tool_calls": 24,
+ "tool_errors": 0,
+ "steps": 15,
+ "tokens": 29442,
+ "cost": 0.0066,
+ "wall": 111.6
+}

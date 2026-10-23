@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# run outputs (trajectories, DBs, logs) — regenerate locally, never commit
+office/runs/
+office/runs_x/
+office/runs_old/
+office/runs_x_easy_v0/
+office/export/
+office/.fill_busy
+office/results/gw_throttle.jsonl
+office/results/pi_ledger.jsonl
+logs/
+*.log
+*.db
+*.sqlite
+tmp/
+
+# RL artefacts
+rl/dist/
+rl/tokenizer/
+rl/data/cache/
+rl/data/out/
+rl/eval/spotcheck_1022/*.jsonl
+*.safetensors
+*.bin
+*.pt
+ckpt/
+eval_runs/
+
+# secrets / local config — never commit
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+opencode*.json
+!rl/eval/opencode_lane/opencode-vllm.json
+traj-opencode*.json
+AUTODL_ACCESS.md

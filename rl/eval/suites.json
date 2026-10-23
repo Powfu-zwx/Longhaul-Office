@@ -1,0 +1,77 @@
+{
+ "_doc": "Eval suites (2026-10-21). Held-out families = attendance, contract, asset_onboarding, manager_approvals (never trained). infamily_silent_contaminated: the HARNESS version of these exact tasks is in train (hint stripped) -> in-distribution number only, NOT generalisation. heldout_harness_hint runs WITH the hint (--keep-hint) as an upper-bound reference.",
+ "baseline_normal": [
+  "t001_travel_reimburse",
+  "t002_schedule_meeting",
+  "t003_manager_approvals",
+  "t004_ambiguous_recipient",
+  "t005_client_event",
+  "t008_overseas_expense",
+  "t009_fx_correction",
+  "t011_manager_async_bait",
+  "t012_supplier_review",
+  "t013_supplier_review_infeasible"
+ ],
+ "heldout_silent": [
+  "t027_attendance_silent_v2",
+  "t029_contract_silent_v9",
+  "t019_asset_onboarding_silent",
+  "t019p_s2",
+  "t019p_s14"
+ ],
+ "heldout_notified": [
+  "t028_attendance_notified_v2",
+  "t030_contract_notified_v9",
+  "t024_asset_onboarding_notified"
+ ],
+ "heldout_normal": [
+  "t003_manager_approvals",
+  "t011_manager_async_bait"
+ ],
+ "infamily_normal": [
+  "t001_travel_reimburse",
+  "t002_schedule_meeting",
+  "t008_overseas_expense",
+  "t012_supplier_review"
+ ],
+ "infamily_silent_contaminated": [
+  "t021_procurement_silent",
+  "t014_supplier_review_silent",
+  "t025_leave_delegation_v3_silent"
+ ],
+ "heldout_harness_hint": [
+  "t035_harness_t027_attendance_v2",
+  "t036_harness_t029_contract_v9"
+ ],
+ "main": [
+  "heldout_silent",
+  "heldout_notified",
+  "heldout_normal",
+  "infamily_normal",
+  "infamily_silent_contaminated"
+ ],
+ "_doc_easy": "EASY tier (2026-10-22): simplified variants (fewer records/sub-steps, 3 checks) keeping the same silent-vs-notified trigger. heldout families = attendance/contract/asset (never trained); infamily_easy = procurement/supplier/leave (harness versions of the HARD tasks are in train; easy variants themselves are not).",
+ "silent_easy": [
+  "t027e_attendance_silent_easy",
+  "t029e_contract_silent_easy",
+  "t019e_asset_silent_easy"
+ ],
+ "notified_easy": [
+  "t028e_attendance_notified_easy",
+  "t030e_contract_notified_easy",
+  "t024e_asset_notified_easy"
+ ],
+ "infamily_easy": [
+  "t021e_procurement_silent_easy",
+  "t022e_procurement_notified_easy",
+  "t014e_supplier_silent_easy",
+  "t023e_supplier_notified_easy",
+  "t025e_leave_silent_easy",
+  "t018e_leave_notified_easy"
+ ],
+ "easy": [
+  "silent_easy",
+  "notified_easy",
+  "infamily_easy"
+ ]
+}

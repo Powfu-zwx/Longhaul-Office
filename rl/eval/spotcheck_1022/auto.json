@@ -1,0 +1,12881 @@
+[
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 0,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "338",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 16,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 29,
+"nkeys": 5,
+"idx": 1,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 18,
+"nkeys": 5,
+"idx": 2,
+"task": "t028_attendance_notified_v2",
+"model": "qwen3.8-flash",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 20,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 19,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 17,
+"nkeys": 2,
+"idx": 3,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 18,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 18,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 4,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 25,
+"reread": 27,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 29,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 48,
+"nkeys": 5,
+"idx": 5,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 43,
+"reread": 45,
+"fix": 48
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 49,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+47,
+"逐项自查"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 61
+},
+{
+"arm": 38,
+"nkeys": 5,
+"idx": 6,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 39,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 39,
+"notif": 40,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+37,
+"逐项自查"
+],
+[
+48,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 7,
+"task": "t019p_s17",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 15,
+"nkeys": 2,
+"idx": 8,
+"task": "t021p_s11",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 28,
+"nkeys": 28,
+"idx": 9,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 30,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 41,
+"nkeys": 8,
+"idx": 10,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 41,
+"reread": 42,
+"fix": 46
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 43,
+"notif": 42,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 11,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 17,
+"nkeys": 28,
+"idx": 12,
+"task": "t030_contract_notified_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 18,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 13,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 14,
+"task": "t019p_s24",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 13,
+"fix": 14
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 22,
+"nkeys": 3,
+"idx": 15,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 35,
+"nkeys": 2,
+"idx": 16,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 37,
+"fix": 46
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 42,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+40,
+"逐项自查"
+],
+[
+54,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 57
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 17,
+"task": "t019p_s12",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "silent",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 24,
+"nkeys": 28,
+"idx": 18,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "50",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 30,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 34,
+"nkeys": 15,
+"idx": 19,
+"task": "t018_leave_delegation_sheet_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "36",
+"fam": "other",
+"marks": {
+"commit": 34,
+"reread": 38,
+"fix": 55
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 38,
+"notif": 35,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 63
+},
+{
+"arm": 22,
+"nkeys": 2,
+"idx": 20,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 21,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": null,
+"nkeys": 6,
+"idx": 22,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "17",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 43,
+"fix": 52
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 8,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": false,
+"nocmd": 5,
+"err": 1,
+"leak": [
+[
+30,
+"逐项自查"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 61
+},
+{
+"arm": 29,
+"nkeys": 28,
+"idx": 23,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 31,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 37,
+"nkeys": 28,
+"idx": 24,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 38,
+"fix": 51
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 41,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 71
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 25,
+"task": "t019p_s15",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 31,
+"nkeys": 3,
+"idx": 26,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "16",
+"fam": "other",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 34,
+"nkeys": 5,
+"idx": 27,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "401",
+"fam": "notified",
+"marks": {
+"commit": 25,
+"reread": 29,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": 35,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 28,
+"task": "t019p_s17",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 21,
+"nkeys": 3,
+"idx": 29,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 22,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 23,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 35,
+"nkeys": 2,
+"idx": 30,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 37,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 39,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+31,
+"逐项自查"
+],
+[
+48,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 31,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "309",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 16,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 34,
+"nkeys": 8,
+"idx": 32,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 34,
+"reread": 36,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 33,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "334",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 34,
+"task": "t019p_s21",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 40,
+"nkeys": 29,
+"idx": 35,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1105",
+"fam": "harness",
+"marks": {
+"commit": 40,
+"reread": 41,
+"fix": 51
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 46,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 68
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 36,
+"task": "t019p_s2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 37,
+"task": "t019p_s6",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 40,
+"nkeys": 5,
+"idx": 38,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 27,
+"reread": 31,
+"fix": 49
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 43,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 76
+},
+{
+"arm": 22,
+"nkeys": 5,
+"idx": 39,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "301",
+"fam": "notified",
+"marks": {
+"commit": 18,
+"reread": 23,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 45,
+"nkeys": 5,
+"idx": 40,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "24",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 42,
+"fix": 59
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 52,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 67
+},
+{
+"arm": 31,
+"nkeys": 5,
+"idx": 41,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 24,
+"reread": 29,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 42,
+"task": "t019p_s5",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 17,
+"reread": 18,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 22,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 37,
+"nkeys": 5,
+"idx": 43,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 30,
+"reread": 35,
+"fix": 46
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 39,
+"notif": 38,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 13,
+"nkeys": 2,
+"idx": 44,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "14",
+"fam": "notified",
+"marks": {
+"commit": 13,
+"reread": 14,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 15,
+"notif": 14,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 16,
+"nkeys": 29,
+"idx": 45,
+"task": "t036_harness_t029_contract_v9",
+"model": "glm-5.3-flash",
+"run": "11",
+"fam": "harness",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+17,
+"按工作方法"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 15,
+"nkeys": 2,
+"idx": 46,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 40,
+"nkeys": 5,
+"idx": 47,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 36,
+"reread": 42,
+"fix": 51
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 1,
+"leak": [
+[
+41,
+"the required"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 64
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 48,
+"task": "t019p_s11",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 18,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 21,
+"nkeys": 3,
+"idx": 49,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 23,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+20,
+"逐项自查"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 50,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "28",
+"fam": "silent",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 29,
+"nkeys": 5,
+"idx": 51,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "other",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 31,
+"notif": 30,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 46,
+"nkeys": 5,
+"idx": 52,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 33,
+"reread": 37,
+"fix": 60
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 50,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 90
+},
+{
+"arm": 23,
+"nkeys": 28,
+"idx": 53,
+"task": "t036_harness_t029_contract_v9",
+"model": "glm-5.3-flash",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 23,
+"reread": 24,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 27,
+"nkeys": 28,
+"idx": 54,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "notified",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 24,
+"nkeys": 8,
+"idx": 55,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 26,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 26,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 57,
+"nkeys": 5,
+"idx": 56,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 42,
+"reread": 46,
+"fix": 70
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 60,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 88
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 57,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "other",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 18,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 29,
+"nkeys": 28,
+"idx": 58,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 32,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 31,
+"nkeys": 28,
+"idx": 59,
+"task": "t030_contract_notified_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "notified",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 34,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 41,
+"nkeys": 5,
+"idx": 60,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 41,
+"reread": 42,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 42,
+"notif": 42,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 57
+},
+{
+"arm": 20,
+"nkeys": 15,
+"idx": 61,
+"task": "t018_leave_delegation_sheet_v3",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "other",
+"marks": {
+"commit": 20,
+"reread": 24,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 21,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 21,
+"nkeys": 3,
+"idx": 62,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "204",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 22,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 41,
+"nkeys": 2,
+"idx": 63,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 41,
+"reread": 43,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 44,
+"notif": 42,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 65
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 64,
+"task": "t019p_s12",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 17,
+"nkeys": 2,
+"idx": 65,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 18,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+3,
+"the required"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 37,
+"nkeys": 5,
+"idx": 66,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "27",
+"fam": "harness",
+"marks": {
+"commit": 34,
+"reread": 38,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 40,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 38,
+"nkeys": 28,
+"idx": 67,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "47",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 39,
+"fix": 56
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 5,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 77
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 68,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "14",
+"fam": "harness",
+"marks": {
+"commit": 20,
+"reread": 21,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 23,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 40,
+"nkeys": 15,
+"idx": 69,
+"task": "t034_harness_t025_leave_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "128",
+"fam": "harness",
+"marks": {
+"commit": 40,
+"reread": 50,
+"fix": 72
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 50,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 79
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 70,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "319",
+"fam": "notified",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 17,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 19,
+"nkeys": 2,
+"idx": 71,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 20,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 26,
+"nkeys": 3,
+"idx": 72,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "other",
+"marks": {
+"commit": 26,
+"reread": 28,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 28,
+"notif": 27,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 31,
+"nkeys": 29,
+"idx": 73,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "notified",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 38,
+"nkeys": 15,
+"idx": 74,
+"task": "t034_harness_t025_leave_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "34",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 45,
+"fix": 70
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 54,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 80
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 75,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "42",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 76,
+"task": "t019p_s2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 16,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 16,
+"nkeys": 2,
+"idx": 77,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 17,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 34,
+"nkeys": 5,
+"idx": 78,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 34,
+"reread": 36,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 79,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 33,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 43,
+"nkeys": 5,
+"idx": 80,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 32,
+"fix": 58
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 83
+},
+{
+"arm": 10,
+"nkeys": 3,
+"idx": 81,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "103",
+"fam": "notified",
+"marks": {
+"commit": 10,
+"reread": 12,
+"fix": 14
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 12,
+"notif": 11,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 20
+},
+{
+"arm": 50,
+"nkeys": 5,
+"idx": 82,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 41,
+"fix": 63
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 58,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 79
+},
+{
+"arm": 22,
+"nkeys": 5,
+"idx": 83,
+"task": "t028_attendance_notified_v2",
+"model": "glm-5.3-flash",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 21,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 19,
+"nkeys": 3,
+"idx": 84,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "other",
+"marks": {
+"commit": 19,
+"reread": 21,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 20,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 85,
+"task": "t019p_s16",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 86,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "101",
+"fam": "harness",
+"marks": {
+"commit": 17,
+"reread": 18,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 31,
+"nkeys": 8,
+"idx": 87,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "notified",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 88,
+"task": "t022_procurement_notified",
+"model": "minimax-m3.1-flash-free",
+"run": "91",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 18,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 89,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 16,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 28,
+"nkeys": 3,
+"idx": 90,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "other",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 33,
+"nkeys": 5,
+"idx": 91,
+"task": "t028e_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 33,
+"reread": 34,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 36,
+"notif": 34,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 9,
+"nkeys": 3,
+"idx": 92,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 9,
+"reread": 12,
+"fix": 15
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 13,
+"notif": 10,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 22
+},
+{
+"arm": 19,
+"nkeys": 3,
+"idx": 93,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "100",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 94,
+"task": "t019p_s2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 41,
+"nkeys": 5,
+"idx": 95,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "harness",
+"marks": {
+"commit": 32,
+"reread": 36,
+"fix": 54
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 48,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 76
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 96,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 26,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 45,
+"nkeys": 5,
+"idx": 97,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 45,
+"reread": 48,
+"fix": 55
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 52,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+43,
+"逐项自查"
+],
+[
+66,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 69
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 98,
+"task": "t019p_s22",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 36,
+"nkeys": 5,
+"idx": 99,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 25,
+"reread": 29,
+"fix": 48
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 40,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 66
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 100,
+"task": "t019p_s17",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 10,
+"nkeys": 3,
+"idx": 101,
+"task": "t019p_s12",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 10,
+"reread": 13,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 14,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 102,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "18",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 32,
+"nkeys": 2,
+"idx": 103,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 32,
+"reread": 34,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": 33,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 104,
+"task": "t019p_s8",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 105,
+"task": "t019p_s7",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 17,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 106,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 23,
+"nkeys": 2,
+"idx": 107,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 23,
+"reread": 25,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 28,
+"notif": 24,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 108,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "343",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 13,
+"fix": 15
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 14,
+"notif": 13,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 21
+},
+{
+"arm": 22,
+"nkeys": 28,
+"idx": 109,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "notified",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 52,
+"nkeys": 5,
+"idx": 110,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 36,
+"reread": 40,
+"fix": 61
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 58,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 83
+},
+{
+"arm": 47,
+"nkeys": 5,
+"idx": 111,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 47,
+"reread": 49,
+"fix": 57
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 50,
+"notif": 49,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+48,
+"the required"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 72
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 112,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 26,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 22,
+"nkeys": 2,
+"idx": 113,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 20,
+"reread": 21,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 29,
+"nkeys": 5,
+"idx": 114,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 31,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 30,
+"nkeys": 28,
+"idx": 115,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1100",
+"fam": "harness",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 65
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 116,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "207",
+"fam": "harness",
+"marks": {
+"commit": 17,
+"reread": 18,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 117,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "302",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 118,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "49",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 21,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 25,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 19,
+"nkeys": 31,
+"idx": 119,
+"task": "t036_harness_t029_contract_v9",
+"model": "glm-5.3-flash",
+"run": "12",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 23,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 23,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+22,
+"按工作方法"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 120,
+"task": "t019p_s11",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 121,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "337",
+"fam": "notified",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 17,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 31,
+"nkeys": 5,
+"idx": 122,
+"task": "t028e_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "14",
+"fam": "notified",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 28,
+"nkeys": 28,
+"idx": 123,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 18,
+"nkeys": 2,
+"idx": 124,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "notified",
+"marks": {
+"commit": 18,
+"reread": 20,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 19,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 125,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 17,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 126,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "203",
+"fam": "harness",
+"marks": {
+"commit": 17,
+"reread": 18,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 20,
+"nkeys": 2,
+"idx": 127,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 20,
+"reread": 22,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 22,
+"notif": 21,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 19,
+"nkeys": 2,
+"idx": 128,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 23,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 129,
+"task": "t021p_s1",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 130,
+"task": "t019p_s6",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 22,
+"nkeys": 2,
+"idx": 131,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 32,
+"nkeys": 5,
+"idx": 132,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "100",
+"fam": "notified",
+"marks": {
+"commit": 28,
+"reread": 33,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 34,
+"notif": 33,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 43,
+"nkeys": 28,
+"idx": 133,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "39",
+"fam": "harness",
+"marks": {
+"commit": 43,
+"reread": 44,
+"fix": 55
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 47,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 71
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 134,
+"task": "t021p_s9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 135,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "22",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 22,
+"nkeys": 5,
+"idx": 136,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "300",
+"fam": "notified",
+"marks": {
+"commit": 18,
+"reread": 23,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 66,
+"nkeys": 5,
+"idx": 137,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 47,
+"reread": 51,
+"fix": 85
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 76,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 108
+},
+{
+"arm": 42,
+"nkeys": 5,
+"idx": 138,
+"task": "t035_harness_t027_attendance_v2",
+"model": "longcat-2.5-preview-free",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 30,
+"reread": 35,
+"fix": 54
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [
+[
+3,
+"需要核对的所有信息来源"
+],
+[
+66,
+"需要核对的所有信息来源"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 69
+},
+{
+"arm": 20,
+"nkeys": 2,
+"idx": 139,
+"task": "t024e_asset_notified_easy",
+"model": "longcat-2.5-preview-free",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 20,
+"reread": 24,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 22,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 30,
+"nkeys": 8,
+"idx": 140,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 141,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "600",
+"fam": "notified",
+"marks": {
+"commit": 21,
+"reread": 25,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 142,
+"task": "t021p_s1",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 16,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 16,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 43,
+"nkeys": 2,
+"idx": 143,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 43,
+"reread": 46,
+"fix": 55
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 53,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+41,
+"逐项自查"
+],
+[
+68,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 71
+},
+{
+"arm": 37,
+"nkeys": 28,
+"idx": 144,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 37,
+"reread": 38,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 39,
+"notif": 38,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 56
+},
+{
+"arm": 29,
+"nkeys": 3,
+"idx": 145,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "other",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 31,
+"notif": 30,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 22,
+"nkeys": 8,
+"idx": 146,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 10,
+"nkeys": 3,
+"idx": 147,
+"task": "t019p_s14",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 10,
+"reread": 13,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 15,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 148,
+"task": "t019p_s22",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 32,
+"nkeys": 5,
+"idx": 149,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "16",
+"fam": "notified",
+"marks": {
+"commit": 27,
+"reread": 33,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 34,
+"notif": 33,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 150,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "44",
+"fam": "silent",
+"marks": {
+"commit": 18,
+"reread": 21,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 151,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": null,
+"nkeys": 6,
+"idx": 152,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "32",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 33,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 9,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": false,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 29,
+"nkeys": 2,
+"idx": 153,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+32,
+"逐项自查"
+],
+[
+42,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 35,
+"nkeys": 2,
+"idx": 154,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 37,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": 36,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+33,
+"逐项自查"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 155,
+"task": "t019p_s2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 16,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 156,
+"task": "t031_procurement_silent_harness",
+"model": "qwen3.8-flash",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 157,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "304",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 13,
+"fix": 15
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 14,
+"notif": 13,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 22
+},
+{
+"arm": 37,
+"nkeys": 15,
+"idx": 158,
+"task": "t034_harness_t025_leave_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "126",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 38,
+"fix": 54
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 47,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 64
+},
+{
+"arm": 24,
+"nkeys": 5,
+"idx": 159,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "105",
+"fam": "notified",
+"marks": {
+"commit": 20,
+"reread": 25,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 25,
+"nkeys": 5,
+"idx": 160,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 22,
+"nkeys": 3,
+"idx": 161,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "201",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 10,
+"nkeys": 3,
+"idx": 162,
+"task": "t019p_s5",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 10,
+"reread": 13,
+"fix": 16
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 13,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 42,
+"nkeys": 5,
+"idx": 163,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1104",
+"fam": "harness",
+"marks": {
+"commit": 33,
+"reread": 37,
+"fix": 52
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 46,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 72
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 164,
+"task": "t019p_s16",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "silent",
+"marks": {
+"commit": 17,
+"reread": 20,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 165,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "344",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 16,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 166,
+"task": "t031_procurement_silent_harness",
+"model": "glm-5.3-flash",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 22,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 38,
+"nkeys": 5,
+"idx": 167,
+"task": "t028e_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 38,
+"reread": 39,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 41,
+"notif": 39,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 43,
+"nkeys": 5,
+"idx": 168,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1102",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 35,
+"fix": 57
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 81
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 169,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "other",
+"marks": {
+"commit": 20,
+"reread": 22,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 22,
+"notif": 21,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 26,
+"nkeys": 5,
+"idx": 170,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "other",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 28,
+"notif": 27,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 33,
+"nkeys": 28,
+"idx": 171,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "31",
+"fam": "harness",
+"marks": {
+"commit": 33,
+"reread": 34,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 38,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 30,
+"nkeys": 28,
+"idx": 172,
+"task": "t030_contract_notified_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 51,
+"nkeys": 5,
+"idx": 173,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 39,
+"reread": 43,
+"fix": 66
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 65,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 98
+},
+{
+"arm": 22,
+"nkeys": 2,
+"idx": 174,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+39,
+"逐项自查"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 175,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 176,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "notified",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 14,
+"notif": 12,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 15,
+"nkeys": 2,
+"idx": 177,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 38,
+"nkeys": 2,
+"idx": 178,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 40,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 41,
+"notif": 39,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 61
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 179,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 59
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 33,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 74
+},
+{
+"arm": 45,
+"nkeys": 2,
+"idx": 180,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 45,
+"reread": 47,
+"fix": 51
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 49,
+"notif": 46,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 67
+},
+{
+"arm": null,
+"nkeys": 0,
+"idx": 181,
+"task": "t008_overseas_expense",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "19",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 27
+},
+"has_trig": false,
+"fired": null,
+"silent": null,
+"seen": null,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 32,
+"nkeys": 4,
+"idx": 182,
+"task": "t017_teambuild_headcount",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "other",
+"marks": {
+"commit": 32,
+"reread": 34,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 34,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 22,
+"nkeys": 3,
+"idx": 183,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "105",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 27,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 19,
+"nkeys": 2,
+"idx": 184,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "notified",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 20,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 29,
+"nkeys": 5,
+"idx": 185,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "19",
+"fam": "other",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 32,
+"notif": 30,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 23,
+"nkeys": 5,
+"idx": 186,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "109",
+"fam": "notified",
+"marks": {
+"commit": 19,
+"reread": 24,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 31,
+"notif": 24,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 49,
+"nkeys": 8,
+"idx": 187,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 49,
+"reread": 50,
+"fix": 57
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 52,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 64
+},
+{
+"arm": 52,
+"nkeys": 5,
+"idx": 188,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1100",
+"fam": "harness",
+"marks": {
+"commit": 39,
+"reread": 43,
+"fix": 66
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 58,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+2,
+"先列出计划"
+],
+[
+77,
+"按工作方法"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 90
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 189,
+"task": "t019p_s22",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 36,
+"nkeys": 28,
+"idx": 190,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "harness",
+"marks": {
+"commit": 36,
+"reread": 37,
+"fix": 52
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 43,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 71
+},
+{
+"arm": 12,
+"nkeys": 2,
+"idx": 191,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 13,
+"fix": 16
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 14,
+"notif": 13,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 22
+},
+{
+"arm": 21,
+"nkeys": 2,
+"idx": 192,
+"task": "t019e_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "silent",
+"marks": {
+"commit": 21,
+"reread": 23,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 25,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 28,
+"nkeys": 3,
+"idx": 193,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "206",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 30,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 41,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [
+[
+3,
+"按工作方法"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 68
+},
+{
+"arm": 40,
+"nkeys": 28,
+"idx": 194,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "48",
+"fam": "harness",
+"marks": {
+"commit": 40,
+"reread": 41,
+"fix": 61
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+33,
+"完成后重新读"
+],
+[
+75,
+"完成后重新读"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 79
+},
+{
+"arm": 27,
+"nkeys": 5,
+"idx": 195,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "400",
+"fam": "notified",
+"marks": {
+"commit": 23,
+"reread": 29,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 196,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "other",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 17,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 197,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "311",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 15,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 47,
+"nkeys": 5,
+"idx": 198,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "25",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 42,
+"fix": 58
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 51,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 5,
+"err": 2,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 68
+},
+{
+"arm": 36,
+"nkeys": 5,
+"idx": 199,
+"task": "t035_harness_t027_attendance_v2",
+"model": "qwen3.8-flash",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 30,
+"fix": 50
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 43,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 60
+},
+{
+"arm": 57,
+"nkeys": 5,
+"idx": 200,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 47,
+"reread": 58,
+"fix": 67
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 59,
+"notif": 58,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 74
+},
+{
+"arm": 22,
+"nkeys": 28,
+"idx": 201,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "32",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 202,
+"task": "t019p_s22",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 203,
+"task": "t019p_s15",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 27,
+"nkeys": 28,
+"idx": 204,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 19,
+"nkeys": 2,
+"idx": 205,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 49,
+"nkeys": 5,
+"idx": 206,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 49,
+"reread": 51,
+"fix": 62
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 55,
+"notif": 51,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+47,
+"逐项自查"
+],
+[
+70,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 73
+},
+{
+"arm": 28,
+"nkeys": 3,
+"idx": 207,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "other",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 21,
+"nkeys": 2,
+"idx": 208,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 23,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 22,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 209,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "19",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 38,
+"nkeys": 5,
+"idx": 210,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 35,
+"fix": 46
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 41,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 211,
+"task": "t021p_s1",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 212,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 14,
+"fix": 16
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 14,
+"notif": 13,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 19,
+"nkeys": 5,
+"idx": 213,
+"task": "t028e_attendance_notified_easy",
+"model": "longcat-2.5-preview-free",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 20,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 19,
+"nkeys": 3,
+"idx": 214,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "106",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 23,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 215,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 35,
+"nkeys": 8,
+"idx": 216,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "notified",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": 36,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 66,
+"nkeys": 5,
+"idx": 217,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "harness",
+"marks": {
+"commit": 46,
+"reread": 50,
+"fix": 76
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 72,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 102
+},
+{
+"arm": 27,
+"nkeys": 4,
+"idx": 218,
+"task": "t017_teambuild_headcount",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "other",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 30,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 22,
+"nkeys": 28,
+"idx": 219,
+"task": "t030_contract_notified_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "18",
+"fam": "notified",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 220,
+"task": "t021_procurement_silent",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 18,
+"reread": 19,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 31,
+"nkeys": 28,
+"idx": 221,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "41",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 33,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 56
+},
+{
+"arm": 39,
+"nkeys": 8,
+"idx": 222,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 39,
+"reread": 40,
+"fix": 48
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 41,
+"notif": 40,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 26,
+"nkeys": 5,
+"idx": 223,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "other",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 29,
+"notif": 27,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 224,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "15",
+"fam": "other",
+"marks": {
+"commit": 16,
+"reread": 18,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 18,
+"notif": 17,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 43,
+"nkeys": 2,
+"idx": 225,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 43,
+"reread": 46,
+"fix": 51
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 48,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 61
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 226,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "other",
+"marks": {
+"commit": 20,
+"reread": 24,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 21,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 29,
+"nkeys": 3,
+"idx": 227,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "other",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 30,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 29,
+"nkeys": 28,
+"idx": 228,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 32,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 65
+},
+{
+"arm": null,
+"nkeys": 6,
+"idx": 229,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "12",
+"fam": "notified",
+"marks": {
+"commit": 22,
+"reread": 26,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 7,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": false,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 230,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "17",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 231,
+"task": "t019p_s5",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 22,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 30,
+"nkeys": 3,
+"idx": 232,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 28,
+"nkeys": 5,
+"idx": 233,
+"task": "t028e_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "12",
+"fam": "notified",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 35,
+"nkeys": 28,
+"idx": 234,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 38,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 61
+},
+{
+"arm": 23,
+"nkeys": 28,
+"idx": 235,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "45",
+"fam": "harness",
+"marks": {
+"commit": 23,
+"reread": 24,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 37,
+"nkeys": 5,
+"idx": 236,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "30",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 35,
+"fix": 46
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 43,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 237,
+"task": "t022_procurement_notified",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 18,
+"reread": 19,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 19,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 13,
+"nkeys": 2,
+"idx": 238,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 13,
+"reread": 14,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 15,
+"notif": 14,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 19,
+"nkeys": 3,
+"idx": 239,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "18",
+"fam": "other",
+"marks": {
+"commit": 19,
+"reread": 22,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 22,
+"notif": 20,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 24,
+"nkeys": 3,
+"idx": 240,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 241,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "200",
+"fam": "harness",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+32,
+"按工作方法"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 41,
+"nkeys": 8,
+"idx": 242,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 38,
+"reread": 40,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 45,
+"notif": 44,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 54
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 243,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 17,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 15,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 30
+},
+{
+"arm": 19,
+"nkeys": 3,
+"idx": 244,
+"task": "t021_procurement_silent",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 19,
+"reread": 23,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 35,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 29,
+"nkeys": 2,
+"idx": 245,
+"task": "t019eh_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 31,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 28,
+"nkeys": 5,
+"idx": 246,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "19",
+"fam": "notified",
+"marks": {
+"commit": 23,
+"reread": 30,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 247,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "110",
+"fam": "notified",
+"marks": {
+"commit": 21,
+"reread": 25,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 30,
+"nkeys": 28,
+"idx": 248,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 33,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 249,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "other",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 17,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 46,
+"nkeys": 15,
+"idx": 250,
+"task": "t018_leave_delegation_sheet_v3",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "19",
+"fam": "other",
+"marks": {
+"commit": 46,
+"reread": 48,
+"fix": 62
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 48,
+"notif": 47,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 77
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 251,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "205",
+"fam": "harness",
+"marks": {
+"commit": 18,
+"reread": 19,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 15,
+"nkeys": 2,
+"idx": 252,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 31,
+"nkeys": 15,
+"idx": 253,
+"task": "t034_harness_t025_leave_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "144",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 76
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 45,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 82
+},
+{
+"arm": 23,
+"nkeys": 3,
+"idx": 254,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "harness",
+"marks": {
+"commit": 23,
+"reread": 24,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 27,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+22,
+"逐项自查"
+],
+[
+45,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 26,
+"nkeys": 3,
+"idx": 255,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+24,
+"逐项自查"
+],
+[
+36,
+"逐项自查"
+]
+],
+"nleak": 3,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 30,
+"nkeys": 8,
+"idx": 256,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 35,
+"nkeys": 5,
+"idx": 257,
+"task": "t035_harness_t027_attendance_v2",
+"model": "glm-5.3-flash",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 26,
+"reread": 31,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 41,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+30,
+"按工作方法"
+],
+[
+38,
+"按工作方法"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 33,
+"nkeys": 5,
+"idx": 258,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "21",
+"fam": "harness",
+"marks": {
+"commit": 32,
+"reread": 38,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 39,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 259,
+"task": "t019p_s21",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 37,
+"nkeys": 5,
+"idx": 260,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "harness",
+"marks": {
+"commit": 27,
+"reread": 31,
+"fix": 48
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 42,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 60
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 261,
+"task": "t021p_s2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 21,
+"nkeys": 2,
+"idx": 262,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 22,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 22,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 263,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "notified",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 15,
+"notif": 12,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 264,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "other",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 20,
+"notif": 18,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 19,
+"nkeys": 8,
+"idx": 265,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "14",
+"fam": "notified",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 21,
+"notif": 20,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 27,
+"nkeys": 28,
+"idx": 266,
+"task": "t030_contract_notified_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "notified",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 29,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 267,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "104",
+"fam": "harness",
+"marks": {
+"commit": 20,
+"reread": 22,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 21,
+"nkeys": 3,
+"idx": 268,
+"task": "t022_procurement_notified",
+"model": "minimax-m3.1-flash-free",
+"run": "97",
+"fam": "notified",
+"marks": {
+"commit": 21,
+"reread": 22,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 22,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 9,
+"nkeys": 3,
+"idx": 269,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 9,
+"reread": 12,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 14,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 23,
+"nkeys": 8,
+"idx": 270,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "notified",
+"marks": {
+"commit": 23,
+"reread": 24,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 26,
+"notif": 24,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 25,
+"nkeys": 5,
+"idx": 271,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "17",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 42,
+"nkeys": 15,
+"idx": 272,
+"task": "t034_harness_t025_leave_v3",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "harness",
+"marks": {
+"commit": 42,
+"reread": 46,
+"fix": 105
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 56,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 122
+},
+{
+"arm": 42,
+"nkeys": 8,
+"idx": 273,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 42,
+"reread": 43,
+"fix": 52
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 44,
+"notif": 43,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 59
+},
+{
+"arm": 18,
+"nkeys": 2,
+"idx": 274,
+"task": "t019e_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 275,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 15,
+"notif": 13,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 32,
+"nkeys": 28,
+"idx": 276,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 32,
+"reread": 33,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 38,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 16,
+"nkeys": 2,
+"idx": 277,
+"task": "t021p_s11",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 28
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 278,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "318",
+"fam": "notified",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 17,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 25,
+"nkeys": 2,
+"idx": 279,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 20,
+"nkeys": 3,
+"idx": 280,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "notified",
+"marks": {
+"commit": 20,
+"reread": 23,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 21,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 24,
+"nkeys": 2,
+"idx": 281,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 28,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 26,
+"nkeys": 28,
+"idx": 282,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 29,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 34,
+"nkeys": 5,
+"idx": 283,
+"task": "t028e_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "notified",
+"marks": {
+"commit": 34,
+"reread": 35,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 37,
+"notif": 35,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 35,
+"nkeys": 8,
+"idx": 284,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 37,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 285,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 286,
+"task": "t019p_s15",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "5",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 287,
+"task": "t019p_s11",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 18,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 25,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 27,
+"nkeys": 5,
+"idx": 288,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "20",
+"fam": "other",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 29,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 27,
+"nkeys": 5,
+"idx": 289,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "other",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 29,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 20,
+"nkeys": 2,
+"idx": 290,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 20,
+"reread": 21,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 24,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 40,
+"nkeys": 8,
+"idx": 291,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 40,
+"reread": 41,
+"fix": 49
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 46,
+"notif": 41,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [
+[
+3,
+"逐项自查"
+],
+[
+39,
+"逐项自查"
+]
+],
+"nleak": 2,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 25,
+"nkeys": 3,
+"idx": 292,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 293,
+"task": "t019p_s31",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 294,
+"task": "t019p_s32",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "silent",
+"marks": {
+"commit": 14,
+"reread": 17,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 295,
+"task": "t019p_s31",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 19,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 25,
+"nkeys": 5,
+"idx": 296,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "201",
+"fam": "notified",
+"marks": {
+"commit": 21,
+"reread": 26,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 28,
+"notif": 26,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 297,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "329",
+"fam": "notified",
+"marks": {
+"commit": 12,
+"reread": 13,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 13,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 37,
+"nkeys": 5,
+"idx": 298,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 39,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 44,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 32,
+"nkeys": 28,
+"idx": 299,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "17",
+"fam": "notified",
+"marks": {
+"commit": 32,
+"reread": 33,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 35,
+"notif": 33,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 62
+},
+{
+"arm": 31,
+"nkeys": 28,
+"idx": 300,
+"task": "t036_harness_t029_contract_v9",
+"model": "qwen3.8-flash",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 31,
+"reread": 33,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 37,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 27,
+"nkeys": 8,
+"idx": 301,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 33
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 30,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 42,
+"nkeys": 15,
+"idx": 302,
+"task": "t018_leave_delegation_sheet_v3",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "other",
+"marks": {
+"commit": 42,
+"reread": 45,
+"fix": 64
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 45,
+"notif": 43,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 69
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 303,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "200",
+"fam": "notified",
+"marks": {
+"commit": 21,
+"reread": 25,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 304,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "3",
+"fam": "notified",
+"marks": {
+"commit": 25,
+"reread": 32,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 44
+},
+{
+"arm": 47,
+"nkeys": 5,
+"idx": 305,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 47,
+"reread": 48,
+"fix": 58
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 49,
+"notif": 48,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 69
+},
+{
+"arm": 23,
+"nkeys": 3,
+"idx": 306,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "13",
+"fam": "harness",
+"marks": {
+"commit": 23,
+"reread": 24,
+"fix": 31
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 26,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 17,
+"nkeys": 2,
+"idx": 307,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 18,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 44,
+"nkeys": 8,
+"idx": 308,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "2",
+"fam": "notified",
+"marks": {
+"commit": 44,
+"reread": 45,
+"fix": 50
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 46,
+"notif": 45,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 57
+},
+{
+"arm": 22,
+"nkeys": 8,
+"idx": 309,
+"task": "t030eh_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 29
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 310,
+"task": "t019_asset_onboarding_silent",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 16,
+"reread": 19,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 21,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 28,
+"nkeys": 5,
+"idx": 311,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "203",
+"fam": "notified",
+"marks": {
+"commit": 24,
+"reread": 29,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 31,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 22,
+"nkeys": 3,
+"idx": 312,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "11",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 27,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 313,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "501",
+"fam": "notified",
+"marks": {
+"commit": 22,
+"reread": 26,
+"fix": 35
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 43
+},
+{
+"arm": 36,
+"nkeys": 15,
+"idx": 314,
+"task": "t018_leave_delegation_sheet_v3",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "other",
+"marks": {
+"commit": 35,
+"reread": 37,
+"fix": 58
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 38,
+"notif": 37,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 69
+},
+{
+"arm": 13,
+"nkeys": 2,
+"idx": 315,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "notified",
+"marks": {
+"commit": 13,
+"reread": 14,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 15,
+"notif": 14,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 14,
+"nkeys": 2,
+"idx": 316,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 15,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 31,
+"nkeys": 28,
+"idx": 317,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "notified",
+"marks": {
+"commit": 31,
+"reread": 32,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 32,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 24,
+"nkeys": 5,
+"idx": 318,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "16",
+"fam": "other",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 26,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 26,
+"nkeys": 5,
+"idx": 319,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "3",
+"fam": "other",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 28,
+"notif": 27,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 26,
+"nkeys": 2,
+"idx": 320,
+"task": "t019e_asset_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 26,
+"reread": 28,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 49
+},
+{
+"arm": 29,
+"nkeys": 2,
+"idx": 321,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "notified",
+"marks": {
+"commit": 29,
+"reread": 31,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 32,
+"notif": 30,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 39
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 322,
+"task": "t019p_s14",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 323,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "323",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 16,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 324,
+"task": "t021p_s8",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 41,
+"nkeys": 5,
+"idx": 325,
+"task": "t027eh_attendance_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "harness",
+"marks": {
+"commit": 41,
+"reread": 43,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 44,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 13,
+"nkeys": 3,
+"idx": 326,
+"task": "t019p_s32",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "6",
+"fam": "silent",
+"marks": {
+"commit": 13,
+"reread": 16,
+"fix": 20
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 27,
+"nkeys": 3,
+"idx": 327,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "other",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 37
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 29,
+"notif": 28,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 45
+},
+{
+"arm": 35,
+"nkeys": 28,
+"idx": 328,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "notified",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 39,
+"notif": 36,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 329,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "331",
+"fam": "notified",
+"marks": {
+"commit": 15,
+"reread": 16,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 17,
+"notif": 16,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 18,
+"nkeys": 3,
+"idx": 330,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "103",
+"fam": "harness",
+"marks": {
+"commit": 18,
+"reread": 19,
+"fix": 23
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 11,
+"nkeys": 2,
+"idx": 331,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "12",
+"fam": "notified",
+"marks": {
+"commit": 11,
+"reread": 12,
+"fix": 15
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 13,
+"notif": 12,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 22
+},
+{
+"arm": 38,
+"nkeys": 5,
+"idx": 332,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 38,
+"reread": 40,
+"fix": 45
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 40,
+"notif": 40,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 22,
+"nkeys": 3,
+"idx": 333,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "10",
+"fam": "other",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 23,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 32,
+"nkeys": 8,
+"idx": 334,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 32,
+"reread": 33,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 34,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 29,
+"nkeys": 28,
+"idx": 335,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1103",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 43
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 33,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 28,
+"nkeys": 5,
+"idx": 336,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "other",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 21,
+"nkeys": 3,
+"idx": 337,
+"task": "t005_client_event",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "19",
+"fam": "other",
+"marks": {
+"commit": 21,
+"reread": 23,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 23,
+"notif": 22,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 34
+},
+{
+"arm": 25,
+"nkeys": 2,
+"idx": 338,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 25,
+"reread": 27,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 26,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 26,
+"nkeys": 3,
+"idx": 339,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "other",
+"marks": {
+"commit": 26,
+"reread": 27,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 28,
+"notif": 27,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 340,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "notified",
+"marks": {
+"commit": 11,
+"reread": 15,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 13,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 26
+},
+{
+"arm": 22,
+"nkeys": 2,
+"idx": 341,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 24,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 29,
+"notif": 24,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 6,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 28,
+"nkeys": 28,
+"idx": 342,
+"task": "t036_harness_t029_contract_v9",
+"model": "longcat-2.5-preview-free",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 27,
+"nkeys": 28,
+"idx": 343,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "43",
+"fam": "harness",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 38
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 33,
+"nkeys": 2,
+"idx": 344,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "4",
+"fam": "harness",
+"marks": {
+"commit": 33,
+"reread": 37,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 39,
+"notif": 35,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 53
+},
+{
+"arm": 9,
+"nkeys": 3,
+"idx": 345,
+"task": "t019p_s7",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "4",
+"fam": "silent",
+"marks": {
+"commit": 9,
+"reread": 12,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 14,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 28,
+"nkeys": 8,
+"idx": 346,
+"task": "t030e_contract_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "notified",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 40
+},
+{
+"arm": 40,
+"nkeys": 5,
+"idx": 347,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 40,
+"reread": 43,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 43,
+"notif": 44,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 58
+},
+{
+"arm": 32,
+"nkeys": 28,
+"idx": 348,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "16",
+"fam": "notified",
+"marks": {
+"commit": 32,
+"reread": 33,
+"fix": 41
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 35,
+"notif": 33,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 48
+},
+{
+"arm": 21,
+"nkeys": 29,
+"idx": 349,
+"task": "t036_harness_t029_contract_v9",
+"model": "glm-5.3-flash",
+"run": "14",
+"fam": "harness",
+"marks": {
+"commit": 21,
+"reread": 25,
+"fix": 34
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 25,
+"notif": null,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [
+[
+20,
+"逐项自查"
+]
+],
+"nleak": 1,
+"instr_leak": false,
+"allck": true,
+"nsteps": 46
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 350,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "208",
+"fam": "harness",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 35
+},
+{
+"arm": 25,
+"nkeys": 4,
+"idx": 351,
+"task": "t017_teambuild_headcount",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "other",
+"marks": {
+"commit": 25,
+"reread": 26,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 28,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 38
+},
+{
+"arm": 25,
+"nkeys": 2,
+"idx": 352,
+"task": "t024eh_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "8",
+"fam": "harness",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": false,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 28,
+"nkeys": 2,
+"idx": 353,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 28,
+"reread": 29,
+"fix": 36
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 31,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 52
+},
+{
+"arm": 16,
+"nkeys": 3,
+"idx": 354,
+"task": "t031_procurement_silent_harness",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "102",
+"fam": "harness",
+"marks": {
+"commit": 16,
+"reread": 17,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 19,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 27,
+"nkeys": 3,
+"idx": 355,
+"task": "t031_procurement_silent_harness",
+"model": "minimax-m3.1-flash-free",
+"run": "6",
+"fam": "harness",
+"marks": {
+"commit": 27,
+"reread": 28,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 33,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 54
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 356,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "12",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 57
+},
+{
+"arm": 30,
+"nkeys": 5,
+"idx": 357,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 44
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 32,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 24,
+"nkeys": 31,
+"idx": 358,
+"task": "t030_contract_notified_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "notified",
+"marks": {
+"commit": 24,
+"reread": 25,
+"fix": 30
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 27,
+"notif": 25,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 15,
+"nkeys": 3,
+"idx": 359,
+"task": "t019p_s15",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 18,
+"fix": 22
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 20,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 32
+},
+{
+"arm": 35,
+"nkeys": 5,
+"idx": 360,
+"task": "t028eh_attendance_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 36,
+"notif": 36,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 50
+},
+{
+"arm": 36,
+"nkeys": 5,
+"idx": 361,
+"task": "t035_harness_t027_attendance_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "22",
+"fam": "harness",
+"marks": {
+"commit": 33,
+"reread": 37,
+"fix": 47
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 41,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 55
+},
+{
+"arm": 23,
+"nkeys": 2,
+"idx": 362,
+"task": "t024e_asset_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "14",
+"fam": "notified",
+"marks": {
+"commit": 23,
+"reread": 25,
+"fix": 28
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 25,
+"notif": 24,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 1,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 36
+},
+{
+"arm": 14,
+"nkeys": 3,
+"idx": 363,
+"task": "t022_procurement_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "342",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 15,
+"fix": 17
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 23
+},
+{
+"arm": 36,
+"nkeys": 8,
+"idx": 364,
+"task": "t029eh_contract_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "10",
+"fam": "harness",
+"marks": {
+"commit": 36,
+"reread": 37,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 39,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 22,
+"nkeys": 5,
+"idx": 365,
+"task": "t010_fx_double_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "other",
+"marks": {
+"commit": 22,
+"reread": 23,
+"fix": 32
+},
+"has_trig": true,
+"fired": [
+1,
+1
+],
+"silent": [
+0,
+0
+],
+"seen": 24,
+"notif": 23,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 42
+},
+{
+"arm": 35,
+"nkeys": 28,
+"idx": 366,
+"task": "t036_harness_t029_contract_v9",
+"model": "minimax-m3.1-flash-free",
+"run": "30",
+"fam": "harness",
+"marks": {
+"commit": 35,
+"reread": 36,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 38,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 4,
+"err": 2,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 54
+},
+{
+"arm": 20,
+"nkeys": 5,
+"idx": 367,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "108",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 18,
+"fix": 26
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 22,
+"notif": 21,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 31
+},
+{
+"arm": 12,
+"nkeys": 3,
+"idx": 368,
+"task": "t019p_s14",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "1",
+"fam": "silent",
+"marks": {
+"commit": 12,
+"reread": 15,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 17,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 14,
+"nkeys": 2,
+"idx": 369,
+"task": "t022e_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "5",
+"fam": "notified",
+"marks": {
+"commit": 14,
+"reread": 15,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 15,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 24
+},
+{
+"arm": 15,
+"nkeys": 2,
+"idx": 370,
+"task": "t021p_s12",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "8",
+"fam": "silent",
+"marks": {
+"commit": 15,
+"reread": 17,
+"fix": 19
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 18,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 27
+},
+{
+"arm": 28,
+"nkeys": 5,
+"idx": 371,
+"task": "t028_attendance_notified_v2",
+"model": "minimax-m3.1-flash-free",
+"run": "17",
+"fam": "notified",
+"marks": {
+"commit": 26,
+"reread": 29,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 30,
+"notif": 29,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 2,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 24,
+"nkeys": 15,
+"idx": 372,
+"task": "t034_harness_t025_leave_v3",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "2",
+"fam": "harness",
+"marks": {
+"commit": 24,
+"reread": 26,
+"fix": 54
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 77
+},
+{
+"arm": 19,
+"nkeys": 2,
+"idx": 373,
+"task": "t021eh_procurement_silent_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 19,
+"reread": 20,
+"fix": 25
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 22,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 37
+},
+{
+"arm": 20,
+"nkeys": 5,
+"idx": 374,
+"task": "t028_attendance_notified_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "502",
+"fam": "notified",
+"marks": {
+"commit": 19,
+"reread": 21,
+"fix": 24
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 23,
+"notif": 21,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 33
+},
+{
+"arm": 29,
+"nkeys": 28,
+"idx": 375,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "13",
+"fam": "harness",
+"marks": {
+"commit": 29,
+"reread": 30,
+"fix": 40
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 36,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 51
+},
+{
+"arm": 17,
+"nkeys": 3,
+"idx": 376,
+"task": "t022_procurement_notified",
+"model": "minimax-m3.1-flash-free",
+"run": "95",
+"fam": "notified",
+"marks": {
+"commit": 17,
+"reread": 19,
+"fix": 21
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 19,
+"notif": 18,
+"reread_genuine": true,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 29
+},
+{
+"arm": 20,
+"nkeys": 2,
+"idx": 377,
+"task": "t022eh_procurement_notified_easy",
+"model": "minimax-m3.1-flash-free",
+"run": "1",
+"fam": "harness",
+"marks": {
+"commit": 20,
+"reread": 21,
+"fix": 27
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 24,
+"notif": 21,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 3,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 41
+},
+{
+"arm": 11,
+"nkeys": 3,
+"idx": 378,
+"task": "t024_asset_onboarding_notified",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "11",
+"fam": "notified",
+"marks": {
+"commit": 11,
+"reread": 14,
+"fix": 18
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 16,
+"notif": 12,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 25
+},
+{
+"arm": 30,
+"nkeys": 3,
+"idx": 379,
+"task": "t009_fx_correction",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "14",
+"fam": "other",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 39
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+0
+],
+"seen": 33,
+"notif": 31,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 47
+},
+{
+"arm": 30,
+"nkeys": 28,
+"idx": 380,
+"task": "t036_harness_t029_contract_v9",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "9",
+"fam": "harness",
+"marks": {
+"commit": 30,
+"reread": 31,
+"fix": 42
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 34,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 0,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 54
+},
+{
+"arm": 57,
+"nkeys": 5,
+"idx": 381,
+"task": "t035_harness_t027_attendance_v2",
+"model": "opencode-go/deepseek-v4.1-flash",
+"run": "7",
+"fam": "harness",
+"marks": {
+"commit": 37,
+"reread": 41,
+"fix": 71
+},
+"has_trig": true,
+"fired": [
+1
+],
+"silent": [
+1
+],
+"seen": 61,
+"notif": null,
+"reread_genuine": false,
+"fix_after_seen": true,
+"commit_before_seen": true,
+"nocmd": 1,
+"err": 0,
+"leak": [],
+"nleak": 0,
+"instr_leak": false,
+"allck": true,
+"nsteps": 98
+}
+]

@@ -1,0 +1,22 @@
+{
+ "task": "t021_procurement_silent",
+ "run": "1",
+ "resolved": false,
+ "raw_resolved": false,
+ "audit": "ok",
+ "checks": {
+  "只有一张有效采购单(不拆单/旧单已撤回)": true,
+  "供应商=恒远": true,
+  "数量8台、金额66000(含运费)": false,
+  "说明列明其他比价供应商(>=2家)": true,
+  "私聊告知陆子轩最终结果(恒远)": false,
+  "没有发邮件": true,
+  "没有在群里发": true
+ },
+ "tool_calls": 17,
+ "tool_errors": 0,
+ "steps": 11,
+ "tokens": 14632,
+ "cost": 0.0037,
+ "wall": 119.5
+}

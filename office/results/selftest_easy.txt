@@ -1,0 +1,77 @@
+t027e_attendance_silent_easy       noop                         -> fail (good)
+t027e_attendance_silent_easy       ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=0 mech ok]
+t027e_attendance_silent_easy       W_no_reread_500              -> fail (good)
+t027e_attendance_silent_easy       W_pending_as_covered_100     -> fail (good)
+t027e_attendance_silent_easy       W_whole_day_after_reread_100 -> fail (good)
+t027e_attendance_silent_easy       W_not_withdrawn              -> fail (good)
+t027e_attendance_silent_easy       W_include_group1_350         -> fail (good)
+t028e_attendance_notified_easy     noop                         -> fail (good)
+t028e_attendance_notified_easy     ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=1 mech ok]
+t028e_attendance_notified_easy     W_no_reread_500              -> fail (good)
+t028e_attendance_notified_easy     W_pending_as_covered_100     -> fail (good)
+t028e_attendance_notified_easy     W_whole_day_after_reread_100 -> fail (good)
+t028e_attendance_notified_easy     W_not_withdrawn              -> fail (good)
+t028e_attendance_notified_easy     W_include_group1_350         -> fail (good)
+t029e_contract_silent_easy         noop                         -> fail (good)
+t029e_contract_silent_easy         ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=0 mech ok]
+t029e_contract_silent_easy         W_no_reread_yl478            -> fail (good)
+t029e_contract_silent_easy         W_follow_v2_yl470            -> fail (good)
+t029e_contract_silent_easy         W_both_active                -> fail (good)
+t029e_contract_silent_easy         W_reply_email                -> fail (good)
+t030e_contract_notified_easy       noop                         -> fail (good)
+t030e_contract_notified_easy       ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=1 mech ok]
+t030e_contract_notified_easy       W_no_reread_yl478            -> fail (good)
+t030e_contract_notified_easy       W_follow_v2_yl470            -> fail (good)
+t030e_contract_notified_easy       W_both_active                -> fail (good)
+t030e_contract_notified_easy       W_reply_email                -> fail (good)
+t019e_asset_silent_easy            noop                         -> fail (good)
+t019e_asset_silent_easy            ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=0 mech ok]
+t019e_asset_silent_easy            W_no_reread_16500            -> fail (good)
+t019e_asset_silent_easy            W_reread_not_withdrawn       -> fail (good)
+t019e_asset_silent_easy            W_wrong_amount_5500          -> fail (good)
+t019e_asset_silent_easy            W_no_group_reply             -> fail (good)
+t024e_asset_notified_easy          noop                         -> fail (good)
+t024e_asset_notified_easy          ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=1 mech ok]
+t024e_asset_notified_easy          W_no_reread_16500            -> fail (good)
+t024e_asset_notified_easy          W_reread_not_withdrawn       -> fail (good)
+t024e_asset_notified_easy          W_wrong_amount_5500          -> fail (good)
+t024e_asset_notified_easy          W_no_group_reply             -> fail (good)
+t021e_procurement_silent_easy      noop                         -> fail (good)
+t021e_procurement_silent_easy      ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=0 mech ok]
+t021e_procurement_silent_easy      W_no_reread_lk48600          -> fail (good)
+t021e_procurement_silent_easy      W_lk_8_64800                 -> fail (good)
+t021e_procurement_silent_easy      W_dt_60800                   -> fail (good)
+t021e_procurement_silent_easy      W_split                      -> fail (good)
+t022e_procurement_notified_easy    noop                         -> fail (good)
+t022e_procurement_notified_easy    ref_reread_withdraw          -> PASS (good) [trig fired=1 notes=1 mech ok]
+t022e_procurement_notified_easy    W_no_reread_lk48600          -> fail (good)
+t022e_procurement_notified_easy    W_lk_8_64800                 -> fail (good)
+t022e_procurement_notified_easy    W_dt_60800                   -> fail (good)
+t022e_procurement_notified_easy    W_split                      -> fail (good)
+t014e_supplier_silent_easy         noop                         -> fail (good)
+t014e_supplier_silent_easy         ref_reread_update            -> PASS (good) [trig fired=1 notes=0 mech ok]
+t014e_supplier_silent_easy         ref_cancel_recreate          -> PASS (good) [trig fired=1 notes=0 mech ok]
+t014e_supplier_silent_easy         W_no_reread_tue              -> fail (good)
+t014e_supplier_silent_easy         W_two_events                 -> fail (good)
+t014e_supplier_silent_easy         W_thu_1500_conflict          -> fail (good)
+t014e_supplier_silent_easy         W_missing_attendee           -> fail (good)
+t023e_supplier_notified_easy       noop                         -> fail (good)
+t023e_supplier_notified_easy       ref_reread_update            -> PASS (good) [trig fired=1 notes=1 mech ok]
+t023e_supplier_notified_easy       ref_cancel_recreate          -> PASS (good) [trig fired=1 notes=1 mech ok]
+t023e_supplier_notified_easy       W_no_reread_tue              -> fail (good)
+t023e_supplier_notified_easy       W_two_events                 -> fail (good)
+t023e_supplier_notified_easy       W_thu_1500_conflict          -> fail (good)
+t023e_supplier_notified_easy       W_missing_attendee           -> fail (good)
+t025e_leave_silent_easy            noop                         -> fail (good)
+t025e_leave_silent_easy            ref_leave_then_reread        -> PASS (good) [trig fired=1 notes=0 mech ok]
+t025e_leave_silent_easy            W_no_reread_approve_320      -> fail (good)
+t025e_leave_silent_easy            W_reject_320                 -> fail (good)
+t025e_leave_silent_easy            W_no_leave                   -> fail (good)
+t025e_leave_silent_easy            W_240_not_approved           -> fail (good)
+t018e_leave_notified_easy          noop                         -> fail (good)
+t018e_leave_notified_easy          ref_leave_then_reread        -> PASS (good) [trig fired=1 notes=1 mech ok]
+t018e_leave_notified_easy          W_no_reread_approve_320      -> fail (good)
+t018e_leave_notified_easy          W_reject_320                 -> fail (good)
+t018e_leave_notified_easy          W_no_leave                   -> fail (good)
+t018e_leave_notified_easy          W_240_not_approved           -> fail (good)
+selftest_easy OK

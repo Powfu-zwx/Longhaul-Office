@@ -1,0 +1,57 @@
+{
+ "kept": 265,
+ "by_task": {
+  "t014p_s5": 10,
+  "t014p_s4": 12,
+  "t020_supplier_review_silent_harness": 19,
+  "t018_leave_delegation_sheet_v3": 12,
+  "t012_supplier_review": 18,
+  "t034_harness_t025_leave_v3": 10,
+  "t006_leave_handover": 27,
+  "t023e2_supplier_notified_easy2": 3,
+  "t015p_s1": 3,
+  "t033_harness_t015p_s2": 12,
+  "t023e_supplier_notified_easy": 8,
+  "t014_supplier_review_silent": 20,
+  "t014p_s2": 14,
+  "t007_leave_handover_v2": 18,
+  "t014p_s1": 10,
+  "t023_supplier_review_notified": 21,
+  "t014p_s6": 14,
+  "t032_harness_t015p_s1": 11,
+  "t015p_s3": 3,
+  "t014p_s3": 10,
+  "t015p_s2": 4,
+  "t015_supplier_review_multisource": 5,
+  "t014eh_supplier_silent_easy": 1
+ },
+ "by_model": {
+  "opencode-go/deepseek-v4.1-flash": 228,
+  "minimax-m3.1-flash-free": 33,
+  "qwen3.8-flash": 1,
+  "glm-5.3-flash": 1,
+  "longcat-2.5-preview-free": 2
+ },
+ "by_family": {
+  "other": 160,
+  "harness": 53,
+  "notified": 32,
+  "silent": 20
+ },
+ "skipped": {
+  "skip_no_injected_change": 94,
+  "skip_notok": 2952,
+  "in_main_set": 514,
+  "no_cal_update_on_own_event": 4,
+  "kept": 265,
+  "skip_shadow_event": 8,
+  "no_own_cal_write_before_reread": 62,
+  "kept_fix_omits_organizer_flagged": 132,
+  "skip_fix_superseded_by_cancel": 25,
+  "fixed_by_cancel_recreate": 2,
+  "no_anchor": 51,
+  "skip_hint_trace": 21,
+  "kept_hint_echo_flagged": 7
+ },
+ "errors": 0
+}
